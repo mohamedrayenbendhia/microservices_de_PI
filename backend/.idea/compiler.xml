@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="Gestion_des_Offres_Demploi" />
+        <module name="Gestion_de_la_Communication" />
+        <module name="Gestion_des_Competences" />
+        <module name="Gestion_Financiere" />
+        <module name="eureka" />
+        <module name="Gestion_des_Utilisateurs" />
+        <module name="Gestion_des_Evaluations" />
+        <module name="Gestion_des_Reclamations" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="Gestion_Financiere" options="-parameters" />
+      <module name="Gestion_de_la_Communication" options="-parameters" />
+      <module name="Gestion_des_Competences" options="-parameters" />
+      <module name="Gestion_des_Evaluations" options="-parameters" />
+      <module name="Gestion_des_Offres_Demploi" options="-parameters" />
+      <module name="Gestion_des_Reclamations" options="-parameters" />
+      <module name="Gestion_des_Utilisateurs" options="-parameters" />
+      <module name="eureka" options="-parameters" />
+    </option>
+  </component>
+</project>
